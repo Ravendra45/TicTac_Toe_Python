@@ -1,2 +1,0 @@
-# TicTacToe_Python
-game
